@@ -32,3 +32,5 @@ git clone https://github.com/tolya231/ai-visibility-research.git /tmp/ai-visibil
 Выводы получены на небольшой выборке (3 сайта, ~45 запросов, ноябрь 2026). Это пилот, а не отраслевая статистика.
 
 Полные результаты замеров: [RESULTS.md](RESULTS.md) (то же в HTML — `results.html`).
+
+Похожие скиллы и разборы проектов можно посмотреть в моем [тг канале](https://t.me/+3s7nnVA0iUUxNDky)
